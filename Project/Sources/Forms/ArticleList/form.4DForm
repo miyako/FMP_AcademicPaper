@@ -1,0 +1,265 @@
+{
+	"$4d": {
+		"version": "1",
+		"kind": "form"
+	},
+	"windowSizingX": "fixed",
+	"windowSizingY": "variable",
+	"windowMinWidth": 1060,
+	"windowMinHeight": 680,
+	"windowMaxWidth": 1060,
+	"windowMaxHeight": 32767,
+	"rightMargin": 0,
+	"bottomMargin": 0,
+	"events": [
+		"onLoad"
+	],
+	"windowTitle": "論文管理",
+	"destination": "listScreen",
+	"method": "method.4dm",
+	"pages": [
+		{
+			"objects": {}
+		},
+		{
+			"objects": {
+				"appTitle": {
+					"type": "text",
+					"left": 200,
+					"top": 12,
+					"width": 320,
+					"height": 28,
+					"text": "論文管理",
+					"fontSize": 18,
+					"bold": true
+				},
+				"statusField": {
+					"type": "input",
+					"left": 640,
+					"top": 14,
+					"width": 400,
+					"height": 24,
+					"dataSource": "Form.status",
+					"dataSourceTypeHint": "text",
+					"enterable": false,
+					"focusable": false,
+					"borderStyle": "systemRounded",
+					"verticalAlign": "middle",
+					"multiline": "no"
+				},
+				"btnNew": {
+					"type": "button",
+					"left": 200,
+					"top": 48,
+					"width": 110,
+					"height": 26,
+					"text": "新規登録",
+					"method": "ObjectMethods/btnNew.4dm",
+					"events": [
+						"onClick"
+					]
+				},
+				"btnFind": {
+					"type": "button",
+					"left": 320,
+					"top": 48,
+					"width": 70,
+					"height": 26,
+					"text": "検索",
+					"method": "ObjectMethods/btnFind.4dm",
+					"events": [
+						"onClick"
+					]
+				},
+				"btnFindClear": {
+					"type": "button",
+					"left": 396,
+					"top": 48,
+					"width": 90,
+					"height": 26,
+					"text": "検索解除",
+					"method": "ObjectMethods/btnFindClear.4dm",
+					"events": [
+						"onClick"
+					]
+				},
+				"btnSortJournal": {
+					"type": "button",
+					"left": 496,
+					"top": 48,
+					"width": 70,
+					"height": 26,
+					"text": "誌名",
+					"method": "ObjectMethods/btnSortJournal.4dm",
+					"events": [
+						"onClick"
+					]
+				},
+				"btnSortYear": {
+					"type": "button",
+					"left": 572,
+					"top": 48,
+					"width": 70,
+					"height": 26,
+					"text": "発行年",
+					"method": "ObjectMethods/btnSortYear.4dm",
+					"events": [
+						"onClick"
+					]
+				},
+				"btnSortNone": {
+					"type": "button",
+					"left": 648,
+					"top": 48,
+					"width": 90,
+					"height": 26,
+					"text": "ソート解除",
+					"method": "ObjectMethods/btnSortNone.4dm",
+					"events": [
+						"onClick"
+					]
+				},
+				"btnXlsx": {
+					"type": "button",
+					"left": 748,
+					"top": 48,
+					"width": 90,
+					"height": 26,
+					"text": "xlsx書出",
+					"method": "ObjectMethods/btnXlsx.4dm",
+					"events": [
+						"onClick"
+					]
+				},
+				"btnText": {
+					"type": "button",
+					"left": 844,
+					"top": 48,
+					"width": 110,
+					"height": 26,
+					"text": "テキスト書出",
+					"method": "ObjectMethods/btnText.4dm",
+					"events": [
+						"onClick"
+					]
+				},
+				"sideLabel": {
+					"type": "text",
+					"left": 20,
+					"top": 80,
+					"width": 160,
+					"height": 20,
+					"text": "種類",
+					"bold": true
+				},
+				"catAll": {
+					"type": "button",
+					"left": 20,
+					"top": 110,
+					"width": 160,
+					"height": 28,
+					"text": "全件",
+					"method": "ObjectMethods/catAll.4dm",
+					"events": [
+						"onClick"
+					]
+				},
+				"catJA": {
+					"type": "button",
+					"left": 20,
+					"top": 144,
+					"width": 160,
+					"height": 28,
+					"text": "雑誌 和文",
+					"method": "ObjectMethods/catJA.4dm",
+					"events": [
+						"onClick"
+					]
+				},
+				"catEN": {
+					"type": "button",
+					"left": 20,
+					"top": 178,
+					"width": 160,
+					"height": 28,
+					"text": "雑誌 欧文",
+					"method": "ObjectMethods/catEN.4dm",
+					"events": [
+						"onClick"
+					]
+				},
+				"catBookJA": {
+					"type": "button",
+					"left": 20,
+					"top": 212,
+					"width": 160,
+					"height": 28,
+					"text": "単行本 和文",
+					"method": "ObjectMethods/catBookJA.4dm",
+					"events": [
+						"onClick"
+					]
+				},
+				"catBookEN": {
+					"type": "button",
+					"left": 20,
+					"top": 246,
+					"width": 160,
+					"height": 28,
+					"text": "単行本 欧文",
+					"method": "ObjectMethods/catBookEN.4dm",
+					"events": [
+						"onClick"
+					]
+				},
+				"lbArticles": {
+					"type": "listbox",
+					"left": 200,
+					"top": 84,
+					"width": 840,
+					"height": 560,
+					"sizingY": "grow",
+					"listboxType": "collection",
+					"dataSource": "Form.rows",
+					"currentItemSource": "Form.selected",
+					"selectionMode": "single",
+					"resizingMode": "legacy",
+					"rowHeight": "28px",
+					"verticalAlign": "middle",
+					"columns": [
+						{
+							"name": "colBiblio",
+							"dataSource": "This.biblio",
+							"width": 520,
+							"minWidth": 200,
+							"truncateMode": "none",
+							"enterable": false,
+							"header": {
+								"name": "hdrBiblio",
+								"text": "書誌情報"
+							}
+						},
+						{
+							"name": "colAuthors",
+							"dataSource": "This.authors",
+							"width": 300,
+							"minWidth": 120,
+							"truncateMode": "none",
+							"enterable": false,
+							"header": {
+								"name": "hdrAuthors",
+								"text": "著者"
+							}
+						}
+					],
+					"method": "ObjectMethods/lbArticles.4dm",
+					"events": [
+						"onSelectionChange",
+						"onDoubleClick"
+					]
+				}
+			}
+		}
+	],
+	"menuBar": "Menu Bar #1"
+}

@@ -1,0 +1,46 @@
+{
+  "$4d": {
+    "version": "1",
+    "kind": "form"
+  },
+  "windowSizingX": "fixed",
+  "windowSizingY": "fixed",
+  "windowMinWidth": 440,
+  "windowMinHeight": 300,
+  "windowMaxWidth": 440,
+  "windowMaxHeight": 300,
+  "rightMargin": 20,
+  "bottomMargin": 20,
+  "events": [],
+  "windowTitle": "論文管理 について",
+  "destination": "detailScreen",
+  "pages": [
+    { "objects": {} },
+    {
+      "objects": {
+        "titleText": {
+          "type": "text", "left": 20, "top": 16, "width": 400, "height": 30,
+          "text": "論文管理", "fontSize": 20, "bold": true, "horizontalAlignment": "center"
+        },
+        "verText": {
+          "type": "text", "left": 20, "top": 50, "width": 400, "height": 20,
+          "text": "4D 移植版 (4D 21 R5)", "horizontalAlignment": "center"
+        },
+        "descText": {
+          "type": "text", "left": 20, "top": 84, "width": 400, "height": 90,
+          "text": "書誌情報（論文・単行本）を登録し、参考文献形式の書誌事項と著者一覧を管理するサンプルアプリケーションです。\rデータの検索・ソート・xlsx/テキスト書き出しに対応しています。",
+          "horizontalAlignment": "center"
+        },
+        "creditText": {
+          "type": "text", "left": 20, "top": 184, "width": 400, "height": 60,
+          "text": "原作: 「論文管理」 株式会社スプラッシュ (https://splash.jp)\rClaris FileMaker サンプルアプリ (content.claris.com/jpapps/0093)\rこの 4D への移植は原作とは関係ありません。",
+          "horizontalAlignment": "center"
+        },
+        "btnClose": {
+          "type": "button", "left": 170, "top": 250, "width": 100, "height": 28,
+          "text": "閉じる", "method": "ObjectMethods/btnClose.4dm", "events": ["onClick"]
+        }
+      }
+    }
+  ]
+}

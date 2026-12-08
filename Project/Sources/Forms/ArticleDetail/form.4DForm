@@ -1,0 +1,471 @@
+{
+	"$4d": {
+		"version": "1",
+		"kind": "form"
+	},
+	"windowSizingX": "fixed",
+	"windowSizingY": "fixed",
+	"windowMinWidth": 740,
+	"windowMinHeight": 660,
+	"windowMaxWidth": 740,
+	"windowMaxHeight": 660,
+	"rightMargin": 20,
+	"bottomMargin": 20,
+	"events": [
+		"onLoad"
+	],
+	"windowTitle": "論文登録・修正",
+	"destination": "detailScreen",
+	"method": "method.4dm",
+	"pages": [
+		{
+			"objects": {}
+		},
+		{
+			"objects": {
+				"lblTitle": {
+					"type": "text",
+					"left": 20,
+					"top": 16,
+					"width": 110,
+					"height": 20,
+					"text": "論文題名"
+				},
+				"inTitle": {
+					"type": "input",
+					"left": 140,
+					"top": 14,
+					"width": 380,
+					"height": 22,
+					"dataSource": "Form.edit.title",
+					"dataSourceTypeHint": "text",
+					"borderStyle": "systemRounded",
+					"verticalAlign": "middle",
+					"multiline": "no"
+				},
+				"lblJournal": {
+					"type": "text",
+					"left": 20,
+					"top": 46,
+					"width": 110,
+					"height": 20,
+					"text": "誌名/書名"
+				},
+				"inJournal": {
+					"type": "input",
+					"left": 140,
+					"top": 44,
+					"width": 380,
+					"height": 22,
+					"dataSource": "Form.edit.journal",
+					"dataSourceTypeHint": "text",
+					"borderStyle": "systemRounded",
+					"verticalAlign": "middle",
+					"multiline": "no"
+				},
+				"chkBook": {
+					"type": "checkbox",
+					"left": 540,
+					"top": 44,
+					"width": 80,
+					"height": 20,
+					"dataSource": "Form.edit.isBook",
+					"text": "単行本"
+				},
+				"chkForeign": {
+					"type": "checkbox",
+					"left": 630,
+					"top": 44,
+					"width": 80,
+					"height": 20,
+					"dataSource": "Form.edit.isForeign",
+					"text": "欧文"
+				},
+				"lblVolume": {
+					"type": "text",
+					"left": 20,
+					"top": 76,
+					"width": 110,
+					"height": 20,
+					"text": "巻"
+				},
+				"inVolume": {
+					"type": "input",
+					"left": 140,
+					"top": 74,
+					"width": 100,
+					"height": 22,
+					"dataSource": "Form.edit.volume",
+					"dataSourceTypeHint": "text",
+					"borderStyle": "systemRounded",
+					"verticalAlign": "middle",
+					"multiline": "no"
+				},
+				"lblIssue": {
+					"type": "text",
+					"left": 250,
+					"top": 76,
+					"width": 60,
+					"height": 20,
+					"text": "号"
+				},
+				"inIssue": {
+					"type": "input",
+					"left": 320,
+					"top": 74,
+					"width": 100,
+					"height": 22,
+					"dataSource": "Form.edit.issue",
+					"dataSourceTypeHint": "text",
+					"borderStyle": "systemRounded",
+					"verticalAlign": "middle",
+					"multiline": "no"
+				},
+				"lblYear": {
+					"type": "text",
+					"left": 440,
+					"top": 76,
+					"width": 60,
+					"height": 20,
+					"text": "発行年"
+				},
+				"inYear": {
+					"type": "input",
+					"left": 510,
+					"top": 74,
+					"width": 100,
+					"height": 22,
+					"dataSource": "Form.edit.year",
+					"dataSourceTypeHint": "text",
+					"borderStyle": "systemRounded",
+					"verticalAlign": "middle",
+					"multiline": "no"
+				},
+				"lblPages": {
+					"type": "text",
+					"left": 20,
+					"top": 106,
+					"width": 110,
+					"height": 20,
+					"text": "掲載ページ"
+				},
+				"inPageStart": {
+					"type": "input",
+					"left": 140,
+					"top": 104,
+					"width": 100,
+					"height": 22,
+					"dataSource": "Form.edit.pageStart",
+					"dataSourceTypeHint": "text",
+					"borderStyle": "systemRounded",
+					"verticalAlign": "middle",
+					"multiline": "no"
+				},
+				"lblDash": {
+					"type": "text",
+					"left": 245,
+					"top": 106,
+					"width": 20,
+					"height": 20,
+					"text": "－"
+				},
+				"inPageEnd": {
+					"type": "input",
+					"left": 270,
+					"top": 104,
+					"width": 100,
+					"height": 22,
+					"dataSource": "Form.edit.pageEnd",
+					"dataSourceTypeHint": "text",
+					"borderStyle": "systemRounded",
+					"verticalAlign": "middle",
+					"multiline": "no"
+				},
+				"lblIsbn": {
+					"type": "text",
+					"left": 20,
+					"top": 136,
+					"width": 110,
+					"height": 20,
+					"text": "ISBN"
+				},
+				"inIsbn": {
+					"type": "input",
+					"left": 140,
+					"top": 134,
+					"width": 180,
+					"height": 22,
+					"dataSource": "Form.edit.bookIsbn",
+					"dataSourceTypeHint": "text",
+					"borderStyle": "systemRounded",
+					"verticalAlign": "middle",
+					"multiline": "no"
+				},
+				"lblBookPages": {
+					"type": "text",
+					"left": 340,
+					"top": 136,
+					"width": 90,
+					"height": 20,
+					"text": "総ページ数"
+				},
+				"inBookPages": {
+					"type": "input",
+					"left": 440,
+					"top": 134,
+					"width": 80,
+					"height": 22,
+					"dataSource": "Form.edit.bookPages",
+					"dataSourceTypeHint": "text",
+					"borderStyle": "systemRounded",
+					"verticalAlign": "middle",
+					"multiline": "no"
+				},
+				"lblPublisher": {
+					"type": "text",
+					"left": 20,
+					"top": 166,
+					"width": 110,
+					"height": 20,
+					"text": "発行所"
+				},
+				"inPublisher": {
+					"type": "input",
+					"left": 140,
+					"top": 164,
+					"width": 380,
+					"height": 22,
+					"dataSource": "Form.edit.bookPublisher",
+					"dataSourceTypeHint": "text",
+					"borderStyle": "systemRounded",
+					"verticalAlign": "middle",
+					"multiline": "no"
+				},
+				"lblDoi": {
+					"type": "text",
+					"left": 20,
+					"top": 196,
+					"width": 110,
+					"height": 20,
+					"text": "DOI"
+				},
+				"inDoi": {
+					"type": "input",
+					"left": 140,
+					"top": 194,
+					"width": 380,
+					"height": 22,
+					"dataSource": "Form.edit.doi",
+					"dataSourceTypeHint": "text",
+					"borderStyle": "systemRounded",
+					"verticalAlign": "middle",
+					"multiline": "no"
+				},
+				"lblUrl": {
+					"type": "text",
+					"left": 20,
+					"top": 226,
+					"width": 110,
+					"height": 20,
+					"text": "入手先URL"
+				},
+				"inUrl": {
+					"type": "input",
+					"left": 140,
+					"top": 224,
+					"width": 380,
+					"height": 22,
+					"dataSource": "Form.edit.url",
+					"dataSourceTypeHint": "text",
+					"borderStyle": "systemRounded",
+					"verticalAlign": "middle",
+					"multiline": "no"
+				},
+				"lblKeywords": {
+					"type": "text",
+					"left": 20,
+					"top": 256,
+					"width": 110,
+					"height": 20,
+					"text": "キーワード"
+				},
+				"inKeywords": {
+					"type": "input",
+					"left": 140,
+					"top": 254,
+					"width": 560,
+					"height": 80,
+					"dataSource": "Form.edit.keywords",
+					"dataSourceTypeHint": "text",
+					"multiline": "yes",
+					"borderStyle": "systemRounded"
+				},
+				"lblNote": {
+					"type": "text",
+					"left": 20,
+					"top": 346,
+					"width": 110,
+					"height": 20,
+					"text": "備考"
+				},
+				"inNote": {
+					"type": "input",
+					"left": 140,
+					"top": 344,
+					"width": 560,
+					"height": 50,
+					"dataSource": "Form.edit.note",
+					"dataSourceTypeHint": "text",
+					"multiline": "yes",
+					"borderStyle": "systemRounded"
+				},
+				"lblBiblio": {
+					"type": "text",
+					"left": 20,
+					"top": 404,
+					"width": 110,
+					"height": 20,
+					"text": "書誌事項"
+				},
+				"inBiblio": {
+					"type": "input",
+					"left": 140,
+					"top": 402,
+					"width": 560,
+					"height": 50,
+					"dataSource": "Form.edit.biblio",
+					"dataSourceTypeHint": "text",
+					"enterable": false,
+					"focusable": false,
+					"multiline": "yes",
+					"borderStyle": "systemRounded"
+				},
+				"lblAuthors": {
+					"type": "text",
+					"left": 20,
+					"top": 464,
+					"width": 110,
+					"height": 20,
+					"text": "著者"
+				},
+				"lbAuthors": {
+					"type": "listbox",
+					"left": 140,
+					"top": 462,
+					"width": 420,
+					"height": 120,
+					"listboxType": "collection",
+					"dataSource": "Form.authorRows",
+					"currentItemSource": "Form.selectedAuthor",
+					"selectionMode": "single",
+					"resizingMode": "legacy",
+					"rowHeight": "24px",
+					"verticalAlign": "middle",
+					"columns": [
+						{
+							"name": "colOrder",
+							"dataSource": "This.orderLabel",
+							"width": 50,
+							"minWidth": 30,
+							"truncateMode": "none",
+							"enterable": false,
+							"header": {
+								"name": "hdrOrder",
+								"text": "順"
+							}
+						},
+						{
+							"name": "colName",
+							"dataSource": "This.display",
+							"width": 200,
+							"minWidth": 80,
+							"truncateMode": "none",
+							"enterable": false,
+							"header": {
+								"name": "hdrName",
+								"text": "著者名"
+							}
+						},
+						{
+							"name": "colAff",
+							"dataSource": "This.affiliation",
+							"width": 150,
+							"minWidth": 60,
+							"truncateMode": "none",
+							"enterable": false,
+							"header": {
+								"name": "hdrAff",
+								"text": "所属"
+							}
+						}
+					],
+					"method": "ObjectMethods/lbAuthors.4dm",
+					"events": [
+						"onSelectionChange",
+						"onDoubleClick"
+					]
+				},
+				"btnAuthorAdd": {
+					"type": "button",
+					"left": 580,
+					"top": 462,
+					"width": 120,
+					"height": 26,
+					"text": "著者追加",
+					"method": "ObjectMethods/btnAuthorAdd.4dm",
+					"events": [
+						"onClick"
+					]
+				},
+				"btnAuthorEdit": {
+					"type": "button",
+					"left": 580,
+					"top": 496,
+					"width": 120,
+					"height": 26,
+					"text": "著者修正",
+					"method": "ObjectMethods/btnAuthorEdit.4dm",
+					"events": [
+						"onClick"
+					]
+				},
+				"btnAuthorDel": {
+					"type": "button",
+					"left": 580,
+					"top": 530,
+					"width": 120,
+					"height": 26,
+					"text": "著者削除",
+					"method": "ObjectMethods/btnAuthorDel.4dm",
+					"events": [
+						"onClick"
+					]
+				},
+				"btnSave": {
+					"type": "button",
+					"left": 460,
+					"top": 600,
+					"width": 110,
+					"height": 28,
+					"text": "保存",
+					"method": "ObjectMethods/btnSave.4dm",
+					"events": [
+						"onClick"
+					]
+				},
+				"btnCancel": {
+					"type": "button",
+					"left": 590,
+					"top": 600,
+					"width": 110,
+					"height": 28,
+					"text": "キャンセル",
+					"method": "ObjectMethods/btnCancel.4dm",
+					"events": [
+						"onClick"
+					]
+				}
+			}
+		}
+	]
+}

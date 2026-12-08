@@ -1,0 +1,167 @@
+{
+	"$4d": {
+		"version": "1",
+		"kind": "form"
+	},
+	"windowSizingX": "fixed",
+	"windowSizingY": "fixed",
+	"windowMinWidth": 460,
+	"windowMinHeight": 370,
+	"windowMaxWidth": 460,
+	"windowMaxHeight": 370,
+	"rightMargin": 20,
+	"bottomMargin": 20,
+	"events": [
+		"onLoad"
+	],
+	"windowTitle": "検索",
+	"destination": "detailScreen",
+	"method": "method.4dm",
+	"pages": [
+		{
+			"objects": {}
+		},
+		{
+			"objects": {
+				"lblTitle": {
+					"type": "text",
+					"left": 20,
+					"top": 18,
+					"width": 90,
+					"height": 20,
+					"text": "論文題名"
+				},
+				"inTitle": {
+					"type": "input",
+					"left": 120,
+					"top": 16,
+					"width": 320,
+					"height": 22,
+					"dataSource": "Form.title",
+					"dataSourceTypeHint": "text",
+					"borderStyle": "systemRounded",
+					"verticalAlign": "middle",
+					"multiline": "no"
+				},
+				"lblJournal": {
+					"type": "text",
+					"left": 20,
+					"top": 50,
+					"width": 90,
+					"height": 20,
+					"text": "誌名/書名"
+				},
+				"inJournal": {
+					"type": "input",
+					"left": 120,
+					"top": 48,
+					"width": 320,
+					"height": 22,
+					"dataSource": "Form.journal",
+					"dataSourceTypeHint": "text",
+					"borderStyle": "systemRounded",
+					"verticalAlign": "middle",
+					"multiline": "no"
+				},
+				"lblAuthor": {
+					"type": "text",
+					"left": 20,
+					"top": 82,
+					"width": 90,
+					"height": 20,
+					"text": "著者名"
+				},
+				"inAuthor": {
+					"type": "input",
+					"left": 120,
+					"top": 80,
+					"width": 320,
+					"height": 22,
+					"dataSource": "Form.author",
+					"dataSourceTypeHint": "text",
+					"borderStyle": "systemRounded",
+					"verticalAlign": "middle",
+					"multiline": "no"
+				},
+				"lblYear": {
+					"type": "text",
+					"left": 20,
+					"top": 114,
+					"width": 90,
+					"height": 20,
+					"text": "発行年"
+				},
+				"inYear": {
+					"type": "input",
+					"left": 120,
+					"top": 112,
+					"width": 120,
+					"height": 22,
+					"dataSource": "Form.year",
+					"dataSourceTypeHint": "text",
+					"borderStyle": "systemRounded",
+					"verticalAlign": "middle",
+					"multiline": "no"
+				},
+				"lblKind": {
+					"type": "text",
+					"left": 20,
+					"top": 146,
+					"width": 90,
+					"height": 20,
+					"text": "種類"
+				},
+				"dropKind": {
+					"type": "dropdown",
+					"left": 120,
+					"top": 144,
+					"width": 160,
+					"height": 22,
+					"dataSource": "Form.dropKind",
+					"dataSourceTypeHint": "object"
+				},
+				"lblLanguage": {
+					"type": "text",
+					"left": 20,
+					"top": 178,
+					"width": 90,
+					"height": 20,
+					"text": "言語"
+				},
+				"dropLanguage": {
+					"type": "dropdown",
+					"left": 120,
+					"top": 176,
+					"width": 160,
+					"height": 22,
+					"dataSource": "Form.dropLanguage",
+					"dataSourceTypeHint": "object"
+				},
+				"btnOK": {
+					"type": "button",
+					"left": 240,
+					"top": 310,
+					"width": 100,
+					"height": 28,
+					"text": "検索",
+					"method": "ObjectMethods/btnOK.4dm",
+					"events": [
+						"onClick"
+					]
+				},
+				"btnCancel": {
+					"type": "button",
+					"left": 350,
+					"top": 310,
+					"width": 100,
+					"height": 28,
+					"text": "キャンセル",
+					"method": "ObjectMethods/btnCancel.4dm",
+					"events": [
+						"onClick"
+					]
+				}
+			}
+		}
+	]
+}
