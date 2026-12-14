@@ -61,8 +61,10 @@ root. `CompileTest` runs `Compile project` and writes `compile.json`
   SpreadsheetML package itself (one sheet, inline strings). Dates, formulas,
   and styles are out of scope for the sample.
 - **`CONFIRM` without a result value.** In 4D 21 R5 `CONFIRM` has no function
-  result (bundled `syntaxEN.json`; confirmed by `Compile project`). Test the
-  `OK` system variable instead of `If (CONFIRM(...))`.
+  result (the [command reference](https://developer.4d.com/docs/commands/confirm)
+  lists no `←` return and states *Modifies variables: OK*; confirmed by
+  `Compile project`). Test the `OK` system variable instead of
+  `If (CONFIRM(...))`.
 - **`Select document` usage.** The classic `Replace` constant no longer
   resolves in 21 R5 (`Compile project`: *The variable REPLACE has not been
   explicitly declared*); an invented constant name even *runs* in interpreted
