@@ -16,6 +16,7 @@
 	],
 	"windowTitle": "検索",
 	"destination": "detailScreen",
+  "menuBar": "Menu Bar #1",
 	"method": "method.4dm",
 	"pages": [
 		{

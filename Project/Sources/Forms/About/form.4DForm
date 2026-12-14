@@ -14,6 +14,7 @@
   "events": [],
   "windowTitle": "論文管理 について",
   "destination": "detailScreen",
+  "menuBar": "Menu Bar #1",
   "pages": [
     { "objects": {} },
     {

@@ -16,6 +16,7 @@
 	],
 	"windowTitle": "論文登録・修正",
 	"destination": "detailScreen",
+  "menuBar": "Menu Bar #1",
 	"method": "method.4dm",
 	"pages": [
 		{

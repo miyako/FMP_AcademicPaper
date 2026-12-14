@@ -16,6 +16,7 @@
 	],
 	"windowTitle": "システム設定",
 	"destination": "detailScreen",
+  "menuBar": "Menu Bar #1",
 	"method": "method.4dm",
 	"pages": [
 		{
