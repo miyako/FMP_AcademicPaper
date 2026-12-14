@@ -8,6 +8,15 @@ var $out : Text
 var $f : 4D.File
 var $n : Integer
 
+// $path may arrive POSIX ("/...", the default File()/Folder() expect) or as a
+// system-style path (":" separators, e.g. the DOCUMENT system variable);
+// normalize to POSIX so File($path) resolves the same way on both inputs
+If (Length($path)>0)
+	If ($path[[1]]#"/")
+		$path:=Convert path system to POSIX($path)
+	End if
+End if
+
 For each ($e; $sel)
 	$out+=Article_ReferenceText($e)+Char(13)
 	$n+=1

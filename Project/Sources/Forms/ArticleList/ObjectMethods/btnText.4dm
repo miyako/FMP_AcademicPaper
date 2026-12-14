@@ -6,7 +6,11 @@ If (FORM Event.code=On Clicked)
 	var $name : Text
 	$name:=Select document(""; "txt"; "テキスト書出"; File name entry)
 	If (OK=1)
-		Export_CitationsText(ArticleList_CurrentSelection(); Document)
-		Form.status:="テキスト書出: "+Document
+		// DOCUMENT is a system-style path (":" separators); the export API and
+		// File() default to POSIX, so convert before handing it on
+		var $posix : Text
+		$posix:=Convert path system to POSIX(Document)
+		Export_CitationsText(ArticleList_CurrentSelection(); $posix)
+		Form.status:="テキスト書出: "+$posix
 	End if
 End if

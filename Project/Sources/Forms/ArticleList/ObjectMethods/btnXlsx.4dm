@@ -6,8 +6,12 @@ If (FORM Event.code=On Clicked)
 	var $name : Text
 	$name:=Select document(""; "xlsx"; "xlsx書出"; File name entry)
 	If (OK=1)
-		If (Export_ArticlesXlsx(ArticleList_CurrentSelection(); Document))
-			Form.status:="xlsx書出: "+Document
+		// DOCUMENT is a system-style path (":" separators); the export API and
+		// File() default to POSIX, so convert before handing it on
+		var $posix : Text
+		$posix:=Convert path system to POSIX(Document)
+		If (Export_ArticlesXlsx(ArticleList_CurrentSelection(); $posix))
+			Form.status:="xlsx書出: "+$posix
 		End if
 	End if
 End if

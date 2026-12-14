@@ -8,6 +8,15 @@ var $rows : Collection
 var $e : Object
 var $row : Collection
 
+// $path may arrive POSIX ("/...", the default File()/Folder() expect) or as a
+// system-style path (":" separators, e.g. the DOCUMENT system variable);
+// normalize to POSIX so File($path) resolves the same way on both inputs
+If (Length($path)>0)
+	If ($path[[1]]#"/")
+		$path:=Convert path system to POSIX($path)
+	End if
+End if
+
 $headers:=New collection("誌名/書名"; "発行年"; "論文題名"; "種類"; "言語"; "巻"; "号"; "開始ページ"; "終了ページ"; "ISBN"; "発行所"; "総ページ数"; "DOI"; "URL"; "キーワード"; "書出用キーワード"; "著者")
 
 $rows:=New collection()

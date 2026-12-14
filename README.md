@@ -70,7 +70,10 @@ root. `CompileTest` runs `Compile project` and writes `compile.json`
   The System Documents theme constant **`File name entry`** is the option
   that lets the user type a new file name — without it only existing files
   can be picked. Also note the command returns only the file **name**; the
-  full path arrives in the `DOCUMENT` system variable.
+  full path arrives in the `DOCUMENT` system variable, which is a
+  **system-style** path (`:` separators) — `File()`/`Folder()` default to
+  POSIX, so convert it with `Convert path system to POSIX` (or pass
+  `Path is system`) before use.
 - **`Collection.orderBy()` does not sort in place** and rejects boolean
   criteria (`[45] Field or variable expected` for `"isFirst desc"`). Author
   ordering uses one precomputed numeric sort key
