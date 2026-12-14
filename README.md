@@ -86,12 +86,11 @@ root. `CompileTest` runs `Compile project` and writes `compile.json`
 - **`ds.X.query("field :+ :1")` is not valid ORDA syntax** — `[1500] The
   ":1" attribute cannot be found`. Contains-matching uses the `@` wildcard:
   `query("name = :1"; "@"+value+"@")`.
-- **Primary keys need explicit indexes.** A `<primary_key>` element alone is
-  not enough when the data file's index metadata disagrees with the catalog:
-  opens delete the indexes and saves fail with `dbmg [1500] Impossible to
-  check non-indexed field … for uniqueness`. Declare
-  `<index kind="regular" unique_keys="true" type="7">` on every PK (and on
-  FK columns).
+- **Primary keys need explicit indexes.** With only `<primary_key>` on the
+  PK fields, saves failed once the data file was opened
+  (`dbmg [1500] Impossible to check non-indexed field … for uniqueness`);
+  declaring `<index kind="regular" unique_keys="true" type="7">` on every
+  PK (and `type="3"` on FK columns) fixed it.
 - **Method names are limited to 31 characters** (see
   [Identifiers](https://developer.4d.com/docs/Concepts/identifiers)). A
   32-character method name reported "Syntax error" at every call site, not
