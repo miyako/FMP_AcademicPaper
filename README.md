@@ -65,17 +65,20 @@ root. `CompileTest` runs `Compile project` and writes `compile.json`
   lists no `←` return and states *Modifies variables: OK*; confirmed by
   `Compile project`). Test the `OK` system variable instead of
   `If (CONFIRM(...))`.
-- **`Select document` usage.** The classic `Replace` constant no longer
-  resolves in 21 R5 (`Compile project`: *The variable REPLACE has not been
-  explicitly declared*); an invented constant name even *runs* in interpreted
-  mode (undeclared variable → 0), so only the compiler reveals the mistake.
-  The System Documents theme constant **`File name entry`** is the option
-  that lets the user type a new file name — without it only existing files
-  can be picked. Also note the command returns only the file **name**; the
-  full path arrives in the `DOCUMENT` system variable, which is a
-  **system-style** path (`:` separators) — `File()`/`Folder()` default to
-  POSIX, so convert it with `Convert path system to POSIX` (or pass
-  `Path is system`) before use.
+- **`Select document` usage** (see the
+  [command reference](https://developer.4d.com/docs/commands/select-document)).
+  The classic `Replace` constant no longer resolves in 21 R5
+  (`Compile project`: *The variable REPLACE has not been explicitly
+  declared*); an invented constant name even *runs* in interpreted mode
+  (undeclared variable → 0), so only the compiler reveals the mistake.
+  The System Documents theme constant **`File name entry`** (value 32) is
+  the option that lets the user type a new file name — without it only
+  existing files can be picked. The command returns only the file
+  **name**; the full path arrives in the `DOCUMENT` system variable
+  (*Modifies variables: OK, Document, error*), which is a **system-style**
+  path (`:` separators) — `File()`/`Folder()` default to POSIX, so convert
+  it with `Convert path system to POSIX` (or pass `Path is system`) before
+  use.
 - **`Collection.orderBy()` does not sort in place** and rejects boolean
   criteria (`[45] Field or variable expected` for `"isFirst desc"`). Author
   ordering uses one precomputed numeric sort key
