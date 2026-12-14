@@ -63,6 +63,14 @@ root. `CompileTest` runs `Compile project` and writes `compile.json`
 - **`CONFIRM` without a result value.** In 4D 21 R5 `CONFIRM` has no function
   result (bundled `syntaxEN.json`; confirmed by `Compile project`). Test the
   `OK` system variable instead of `If (CONFIRM(...))`.
+- **`Select document` usage.** The classic `Replace` constant no longer
+  resolves in 21 R5 (`Compile project`: *The variable REPLACE has not been
+  explicitly declared*); an invented constant name even *runs* in interpreted
+  mode (undeclared variable → 0), so only the compiler reveals the mistake.
+  The System Documents theme constant **`File name entry`** is the option
+  that lets the user type a new file name — without it only existing files
+  can be picked. Also note the command returns only the file **name**; the
+  full path arrives in the `DOCUMENT` system variable.
 - **`Collection.orderBy()` does not sort in place** and rejects boolean
   criteria (`[45] Field or variable expected` for `"isFirst desc"`). Author
   ordering uses one precomputed numeric sort key

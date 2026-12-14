@@ -1,9 +1,12 @@
 //%attributes = {"invisible":true}
 If (FORM Event.code=On Clicked)
-	var $path : Text
-	$path:=Select document(""; "txt"; "テキスト書出"; 0)  // options 0 = confirm before overwriting
+	// Select document returns only the file NAME; the full path arrives in
+	// the DOCUMENT system variable. Without the File name entry option the
+	// user can only pick an existing file, so pass it to allow saving a new one.
+	var $name : Text
+	$name:=Select document(""; "txt"; "テキスト書出"; File name entry)
 	If (OK=1)
-		Export_CitationsText(ArticleList_CurrentSelection(); $path)
-		Form.status:="テキスト書出: "+$path
+		Export_CitationsText(ArticleList_CurrentSelection(); Document)
+		Form.status:="テキスト書出: "+Document
 	End if
 End if
