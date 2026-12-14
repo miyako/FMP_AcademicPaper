@@ -89,8 +89,10 @@ root. `CompileTest` runs `Compile project` and writes `compile.json`
   check non-indexed field … for uniqueness`. Declare
   `<index kind="regular" unique_keys="true" type="7">` on every PK (and on
   FK columns).
-- **Method names are limited to 31 characters.** A 32-character method name
-  reported "Syntax error" at every call site, not at its own definition.
+- **Method names are limited to 31 characters** (see
+  [Identifiers](https://developer.4d.com/docs/Concepts/identifiers)). A
+  32-character method name reported "Syntax error" at every call site, not
+  at its own definition.
 - **Modal dialog structure.** ArticleList runs non-blocking; detail, find,
   author, and settings dialogs are blocking `DIALOG`s whose own object
   methods call `ACCEPT`/`CANCEL` and close themselves first.
